@@ -1,0 +1,109 @@
+{
+    "source_image": "C:/Users/TGDD/Desktop/TaleTown/assets/bai_hoc/Giao dien chinh.png",
+    "source_size": [
+        1920,
+        1080
+    ],
+    "buttons": [
+        {
+            "coords": [
+                1376,
+                1894,
+                99,
+                221
+            ],
+            "name": "menu_bai_hoc_cuoc_song",
+            "path": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_bai_hoc_cuoc_song.png"
+        },
+        {
+            "coords": [
+                1379,
+                1894,
+                285,
+                426
+            ],
+            "name": "menu_the_gioi_vien_tuong",
+            "path": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_the_gioi_vien_tuong.png"
+        },
+        {
+            "coords": [
+                109,
+                586,
+                106,
+                214
+            ],
+            "name": "menu_bau_troi_tuoi_tho",
+            "path": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_bau_troi_tuoi_tho.png"
+        },
+        {
+            "coords": [
+                90,
+                592,
+                285,
+                416
+            ],
+            "name": "menu_khuc_nhac_tam_hon",
+            "path": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_khuc_nhac_tam_hon.png"
+        },
+        {
+            "coords": [
+                80,
+                602,
+                499,
+                634
+            ],
+            "name": "menu_coi_nguon_yeu_thuong",
+            "path": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_coi_nguon_yeu_thuong.png"
+        },
+        {
+            "coords": [
+                93,
+                595,
+                694,
+                838
+            ],
+            "name": "menu_giai_dieu_dat_nuoc",
+            "path": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_giai_dieu_dat_nuoc.png"
+        },
+        {
+            "coords": [
+                93,
+                595,
+                899,
+                1040
+            ],
+            "name": "menu_mau_sac_tram_mien",
+            "path": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_mau_sac_tram_mien.png"
+        },
+        {
+            "coords": [
+                1386,
+                1878,
+                502,
+                637
+            ],
+            "name": "menu_trai_nghiem_truong_thanh",
+            "path": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_trai_nghiem_truong_thanh.png"
+        },
+        {
+            "coords": [
+                1373,
+                1872,
+                701,
+                832
+            ],
+            "name": "menu_hoa_dieu_thien_nhien",
+            "path": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_hoa_dieu_thien_nhien.png"
+        },
+        {
+            "coords": [
+                1373,
+                1866,
+                915,
+                1034
+            ],
+            "name": "menu_trang_sach_cuoc_song",
+            "path": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_trang_sach_cuoc_song.png"
+        }
+    ]
+}

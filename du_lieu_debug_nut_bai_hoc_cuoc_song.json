@@ -1,0 +1,40 @@
+
+{
+    "source_image": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_bai_hoc_cuoc_song.png",
+    "source_size": [
+        1002,
+        566
+    ],
+    "buttons": {
+        "bai_hoc_cuoc_song_bai1": {
+            "name": "bai_hoc_cuoc_song_bai1",
+            "coords": [536, 902, 18, 80],
+            "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\bai_hoc_cuoc_song_bai1.png"
+        },
+        "bai_hoc_cuoc_song_bai2": {
+            "name": "bai_hoc_cuoc_song_bai2",
+            "coords": [540, 902, 131, 200],
+            "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\bai_hoc_cuoc_song_bai2.png"
+        },
+        "bai_hoc_cuoc_song_bai3": {
+            "name": "bai_hoc_cuoc_song_bai3",
+            "coords": [541, 900, 234, 298],
+            "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\bai_hoc_cuoc_song_bai3.png"
+        },
+        "bai_hoc_cuoc_song_bai4": {
+            "name": "bai_hoc_cuoc_song_bai4",
+            "coords": [538, 900, 321, 390],
+            "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\bai_hoc_cuoc_song_bai4.png"
+        },
+        "bai_hoc_cuoc_song_bai5": {
+            "name": "bai_hoc_cuoc_song_bai5",
+            "coords": [543, 902, 416, 476],
+            "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\bai_hoc_cuoc_song_bai5.png"
+        },
+        "bai_hoc_cuoc_song_tongket": {
+            "name": "bai_hoc_cuoc_song_tongket",
+            "coords": [543, 905, 498, 564],
+            "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\bai_hoc_cuoc_song_tongket.png"
+        }
+    }
+}

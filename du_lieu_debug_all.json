@@ -1,0 +1,444 @@
+{
+    "bau_troi_tuoi_tho": {
+        "source_image": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_bau_troi_tuoi_tho.png",
+        "source_size": [
+            1920,
+            1080
+        ],
+        "buttons": {
+            "bau_troi_tuoi_tho_bai1": {
+                "name": "bau_troi_tuoi_tho_bai1",
+                "coords": [
+                    966,
+                    1489,
+                    124,
+                    266
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\bau_troi_tuoi_tho_bai1.png"
+            },
+            "bau_troi_tuoi_tho_bai2": {
+                "name": "bau_troi_tuoi_tho_bai2",
+                "coords": [
+                    981,
+                    1492,
+                    301,
+                    446
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\bau_troi_tuoi_tho_bai2.png"
+            },
+            "bau_troi_tuoi_tho_bai3": {
+                "name": "bau_troi_tuoi_tho_bai3",
+                "coords": [
+                    966,
+                    1506,
+                    546,
+                    671
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\bau_troi_tuoi_tho_bai3.png"
+            },
+            "bau_troi_tuoi_tho_tongket": {
+                "name": "bau_troi_tuoi_tho_tongket",
+                "coords": [
+                    981,
+                    1504,
+                    744,
+                    892
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\bau_troi_tuoi_tho_tongket.png"
+            }
+        }
+    },
+    "khuc_nhac_tam_hon": {
+        "source_image": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_khuc_nhac_tam_hon.png",
+        "source_size": [
+            1920,
+            1080
+        ],
+        "buttons": {
+            "khuc_nhac_tam_hon_bai1": {
+                "name": "khuc_nhac_tam_hon_bai1",
+                "coords": [
+                    904,
+                    1433,
+                    97,
+                    242
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\khuc_nhac_tam_hon_bai1.png"
+            },
+            "khuc_nhac_tam_hon_bai2": {
+                "name": "khuc_nhac_tam_hon_bai2",
+                "coords": [
+                    910,
+                    1433,
+                    307,
+                    458
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\khuc_nhac_tam_hon_bai2.png"
+            },
+            "khuc_nhac_tam_hon_bai3": {
+                "name": "khuc_nhac_tam_hon_bai3",
+                "coords": [
+                    916,
+                    1430,
+                    541,
+                    679
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\khuc_nhac_tam_hon_bai3.png"
+            },
+            "khuc_nhac_tam_hon_tongket": {
+                "name": "khuc_nhac_tam_hon_tongket",
+                "coords": [
+                    913,
+                    1424,
+                    747,
+                    895
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\khuc_nhac_tam_hon_tongket.png"
+            }
+        }
+    },
+    "coi_nguon_yeu_thuong": {
+        "source_image": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_coi_nguon_yeu_thuong.png",
+        "source_size": [
+            1920,
+            1080
+        ],
+        "buttons": {
+            "coi_nguon_yeu_thuong_bai1": {
+                "name": "coi_nguon_yeu_thuong_bai1",
+                "coords": [
+                    922,
+                    1441,
+                    121,
+                    275
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\coi_nguon_yeu_thuong_bai1.png"
+            },
+            "coi_nguon_yeu_thuong_bai2": {
+                "name": "coi_nguon_yeu_thuong_bai2",
+                "coords": [
+                    925,
+                    1441,
+                    337,
+                    473
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\coi_nguon_yeu_thuong_bai2.png"
+            },
+            "coi_nguon_yeu_thuong_bai3": {
+                "name": "coi_nguon_yeu_thuong_bai3",
+                "coords": [
+                    928,
+                    1456,
+                    546,
+                    691
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\coi_nguon_yeu_thuong_bai3.png"
+            },
+            "coi_nguon_yeu_thuong_tongket": {
+                "name": "coi_nguon_yeu_thuong_tongket",
+                "coords": [
+                    922,
+                    1453,
+                    768,
+                    930
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\coi_nguon_yeu_thuong_tongket.png"
+            }
+        }
+    },
+    "giai_dieu_dat_nuoc": {
+        "source_image": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_giai_dieu_dat_nuoc.png",
+        "source_size": [
+            1920,
+            1080
+        ],
+        "buttons": {
+            "giai_dieu_dat_nuoc_bai1": {
+                "name": "giai_dieu_dat_nuoc_bai1",
+                "coords": [
+                    907,
+                    1439,
+                    83,
+                    227
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\giai_dieu_dat_nuoc_bai1.png"
+            },
+            "giai_dieu_dat_nuoc_bai2": {
+                "name": "giai_dieu_dat_nuoc_bai2",
+                "coords": [
+                    907,
+                    1436,
+                    322,
+                    458
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\giai_dieu_dat_nuoc_bai2.png"
+            },
+            "giai_dieu_dat_nuoc_bai3": {
+                "name": "giai_dieu_dat_nuoc_bai3",
+                "coords": [
+                    910,
+                    1430,
+                    541,
+                    685
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\giai_dieu_dat_nuoc_bai3.png"
+            },
+            "giai_dieu_dat_nuoc_tongket": {
+                "name": "giai_dieu_dat_nuoc_tongket",
+                "coords": [
+                    916,
+                    1433,
+                    783,
+                    930
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\giai_dieu_dat_nuoc_tongket.png"
+            }
+        }
+    },
+    "mau_sac_tram_mien": {
+        "source_image": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_mau_sac_tram_mien.png",
+        "source_size": [
+            1920,
+            1080
+        ],
+        "buttons": {
+            "mau_sac_tram_mien_bai1": {
+                "name": "mau_sac_tram_mien_bai1",
+                "coords": [
+                    919,
+                    1436,
+                    92,
+                    242
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\mau_sac_tram_mien_bai1.png"
+            },
+            "mau_sac_tram_mien_bai2": {
+                "name": "mau_sac_tram_mien_bai2",
+                "coords": [
+                    925,
+                    1441,
+                    310,
+                    446
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\mau_sac_tram_mien_bai2.png"
+            },
+            "mau_sac_tram_mien_bai3": {
+                "name": "mau_sac_tram_mien_bai3",
+                "coords": [
+                    933,
+                    1471,
+                    526,
+                    673
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\mau_sac_tram_mien_bai3.png"
+            },
+            "mau_sac_tram_mien_tongket": {
+                "name": "mau_sac_tram_mien_tongket",
+                "coords": [
+                    922,
+                    1427,
+                    759,
+                    889
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\mau_sac_tram_mien_tongket.png"
+            }
+        }
+    },
+    
+    "the_gioi_vien_tuong": {
+        "source_image": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_the_gioi_vien_tuong.png",
+        "source_size": [
+            1920,
+            1080
+        ],
+        "buttons": {
+            "the_gioi_vien_tuong_bai1": {
+                "name": "the_gioi_vien_tuong_bai1",
+                "coords": [
+                    916,
+                    1436,
+                    74,
+                    224
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\the_gioi_vien_tuong_bai1.png"
+            },
+            "the_gioi_vien_tuong_bai2": {
+                "name": "the_gioi_vien_tuong_bai2",
+                "coords": [
+                    898,
+                    1418,
+                    284,
+                    425
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\the_gioi_vien_tuong_bai2.png"
+            },
+            "the_gioi_vien_tuong_bai3": {
+                "name": "the_gioi_vien_tuong_bai3",
+                "coords": [
+                    895,
+                    1430,
+                    541,
+                    676
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\the_gioi_vien_tuong_bai3.png"
+            },
+            "the_gioi_vien_tuong_tongket": {
+                "name": "the_gioi_vien_tuong_tongket",
+                "coords": [
+                    892,
+                    1439,
+                    777,
+                    930
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\the_gioi_vien_tuong_tongket.png"
+            }
+        }
+    },
+    "trai_nghiem_truong_thanh": {
+        "source_image": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_trai_nghiem_truong_thanh.png",
+        "source_size": [
+            1920,
+            1080
+        ],
+        "buttons": {
+            "trai_nghiem_truong_thanh_bai1": {
+                "name": "trai_nghiem_truong_thanh_bai1",
+                "coords": [
+                    913,
+                    1406,
+                    106,
+                    230
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\trai_nghiem_truong_thanh_bai1.png"
+            },
+            "trai_nghiem_truong_thanh_bai3": {
+                "name": "trai_nghiem_truong_thanh_bai3",
+                "coords": [
+                    919,
+                    1424,
+                    526,
+                    676
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\trai_nghiem_truong_thanh_bai3.png"
+            },
+            "trai_nghiem_truong_thanh_bai2": {
+                "name": "trai_nghiem_truong_thanh_bai2",
+                "coords": [
+                    898,
+                    1421,
+                    310,
+                    464
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\trai_nghiem_truong_thanh_bai2.png"
+            },
+            "trai_nghiem_truong_thanh_tongket": {
+                "name": "trai_nghiem_truong_thanh_tongket",
+                "coords": [
+                    922,
+                    1427,
+                    789,
+                    933
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\trai_nghiem_truong_thanh_tongket.png"
+            }
+        }
+    },
+    "hoa_dieu_thien_nhien": {
+        "source_image": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_hoa_dieu_thien_nhien.png",
+        "source_size": [
+            1920,
+            1080
+        ],
+        "buttons": {
+            "hoa_dieu_thien_nhien_bai1": {
+                "name": "hoa_dieu_thien_nhien_bai1",
+                "coords": [
+                    901,
+                    1421,
+                    74,
+                    213
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\hoa_dieu_thien_nhien_bai1.png"
+            },
+            "hoa_dieu_thien_nhien_bai2": {
+                "name": "hoa_dieu_thien_nhien_bai2",
+                "coords": [
+                    922,
+                    1427,
+                    275,
+                    419
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\hoa_dieu_thien_nhien_bai2.png"
+            },
+            "hoa_dieu_thien_nhien_bai3": {
+                "name": "hoa_dieu_thien_nhien_bai3",
+                "coords": [
+                    919,
+                    1436,
+                    505,
+                    644
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\hoa_dieu_thien_nhien_bai3.png"
+            },
+            "hoa_dieu_thien_nhien_tongket": {
+                "name": "hoa_dieu_thien_nhien_tongket",
+                "coords": [
+                    916,
+                    1436,
+                    747,
+                    895
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\hoa_dieu_thien_nhien_tongket.png"
+            }
+        }
+    },
+    "trang_sach_cuoc_song": {
+        "source_image": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\menu_trang_sach_cuoc_song.png",
+        "source_size": [
+            1920,
+            1080
+        ],
+        "buttons": {
+            "trang_sach_cuoc_song_bai1": {
+                "name": "trang_sach_cuoc_song_bai1",
+                "coords": [
+                    910,
+                    1409,
+                    77,
+                    216
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\trang_sach_cuoc_song_bai1.png"
+            },
+            "trang_sach_cuoc_song_bai2": {
+                "name": "trang_sach_cuoc_song_bai2",
+                "coords": [
+                    910,
+                    1424,
+                    266,
+                    425
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\trang_sach_cuoc_song_bai2.png"
+            },
+            "trang_sach_cuoc_song_bai3": {
+                "name": "trang_sach_cuoc_song_bai3",
+                "coords": [
+                    913,
+                    1439,
+                    514,
+                    659
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\trang_sach_cuoc_song_bai3.png"
+            },
+            "trang_sach_cuoc_song_tongket": {
+                "name": "trang_sach_cuoc_song_tongket",
+                "coords": [
+                    922,
+                    1430,
+                    759,
+                    907
+                ],
+                "target_file": "C:\\Users\\TGDD\\Desktop\\TaleTown\\assets\\bai_hoc\\trang_sach_cuoc_song_tongket.png"
+            }
+        }
+    }
+}
